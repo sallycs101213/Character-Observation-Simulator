@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>代餐模擬器</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+ <h1>🏠 代餐模擬器</h1>
+ <nav class="row" id="tabs"></nav>
+ <div class="row"><b id="clock"></b><span id="speeds" class="row"></span></div>
+</header>
+<main>
+ <aside id="left"></aside>
+ <section>
+  <div class="view" id="v-room">
+   <div id="stage"><div id="wall"></div><div id="floor"></div><div id="furns"></div><div id="chars"></div><div id="toast" role="status"></div></div>
+   <div id="bar" class="row"></div>
+  </div>
+  <div class="view" id="v-editor" hidden></div>
+  <div class="view" id="v-relations" hidden></div>
+  <div class="view" id="v-events" hidden></div>
+  <div class="view" id="v-diary" hidden></div>
+  <div class="view" id="v-settings" hidden></div>
+ </section>
+ <aside id="right"></aside>
+</main>
+<div id="modal" hidden><div id="mbox"></div></div>
+<audio id="bgm" loop preload="auto">
+  <source src="audio/bgm.ogg" type="audio/ogg">
+  <source src="audio/bgm.mp3" type="audio/mpeg">
+</audio>
+<script src="js/main.js"></script>
+</body>
+</html>
